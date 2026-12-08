@@ -1,0 +1,9 @@
+{
+  "capacity": 100,
+  "price": "4",
+  "unit_cost": "2",
+  "scenarios": [
+    {"demand": 50, "probability": "0.4"},
+    {"demand": 100, "probability": "0.6"}
+  ]
+}

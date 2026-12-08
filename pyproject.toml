@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bakery-batch-planner"
+description = "Choose a bakery batch size under uncertain demand and a profit floor"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+bakery-batch-planner = "bakery_batch_planner:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["bakery_batch_planner"]
